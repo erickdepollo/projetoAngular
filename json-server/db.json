@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Bruno Hauck",
+      "email": "brunohauck@gmail.com",
+      "phone": "1234567890",
+      "cpf": "58553751023",
+      "password": "123456",
+      "dateBirth": "2022-11-15T03:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Bruno",
+      "email": "brunohauck@gmail.com",
+      "phone": "323",
+      "cpf": "58553751033",
+      "password": "fdsfds",
+      "dateBirth": "2022-11-15T03:00:00.000Z"
+    }
+  ]
+}
